@@ -113,7 +113,7 @@ body{
 }
 
 .container{
-	max-width: 1300px;
+	    max-width: 1560px;
 }
 
 .container,
@@ -172,11 +172,27 @@ body{
     margin-right: -15px;
     margin-left: -15px;
 }
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .row {
+        margin-right: -5px;  /* kam negative margin */
+        margin-left: 15px;   /* 50px se kam, taaki mobile me fit ho jaye */
+    }
+}
 
 .row > *{
 	padding-right: 15px;
 	padding-left: 15px;
 }
+@media (max-width: 576px) {
+    .row > * {
+               width: 110%;
+        max-width: 110%;
+        flex-shrink: 1;
+        margin-left: -24px;
+    }    /* Chhoti screen pe shrink allow kare */
+    }
+
 
 .row.no-gutters{
     margin-right: 0px;
@@ -4928,8 +4944,9 @@ header.main-header .header-sticky.active{
 	}
 
 	.what-we-do-content{
-		padding: 50px 15px 70px;
-		height: auto;
+		padding: 46px 25px 74px;
+        padding-left: 50px;
+        height: auto;
 	}
 
 	.what-we-do-item{
@@ -5258,7 +5275,8 @@ header.main-header .header-sticky.active{
 	}
 
 	.our-features{
-		padding: 50px 0;
+		        padding: 25px 35px;
+				        padding-left: 45px;
 	}
 
 	.our-features-boxes{
