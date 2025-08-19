@@ -169,8 +169,8 @@ body{
 }
 
 .row{
-    margin-right: -15px;
-    margin-left: -15px;
+margin-right: 20px;
+    margin-left: 20px;
 }
 /* Mobile Responsive */
 @media (max-width: 576px) {
@@ -561,7 +561,7 @@ body{
 	color: var(--primary-color);
 	font-size: 20px;
 	font-weight: 700;
-	width: calc(100% - 60px);
+	/* width: calc(100% - 60px); */
 	margin: 0;
 }
 
